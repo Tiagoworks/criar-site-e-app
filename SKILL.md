@@ -1,6 +1,6 @@
 ---
-name: criar-site-e-app
-description: "Acione automaticamente quando o usuário pedir para criar, melhorar, auditar ou otimizar sites, web apps, landing pages, design systems, componentes UI, animações web, bibliotecas de interface, performance Core Web Vitals ou e-mails HTML responsivos, mesmo em pedidos simples sem citar a skill. Não acione para construir backend, APIs, bancos, auth, pagamentos ou disparo de e-mails no servidor (construir-backend), renderização de vídeos MP4 (criar-videos), textos/copy sem layout (escrever-e-vender), ideação aberta do zero (work-brainstorm) ou auditoria massiva multi-ciclo de projeto inteiro (cyclic-worker-team)."
+name: criar-sites-e-web-apps
+description: "Acione automaticamente quando o usuário pedir para criar, melhorar, auditar ou otimizar sites, web apps, landing pages, design systems, componentes UI, animações web, bibliotecas de interface, performance Core Web Vitals ou e-mails HTML responsivos, mesmo em pedidos simples sem citar a skill. Não acione para construir backend, APIs, bancos, auth, pagamentos ou disparo de e-mails no servidor (construir-backend-e-apis), renderização de vídeos MP4 (criar-videos-por-codigo), textos/copy sem layout (copy-de-vendas-e-conversao), ideação aberta do zero (work-brainstorm) ou auditoria massiva multi-ciclo de projeto inteiro (cyclic-worker-team)."
 license: Apache-2.0
 metadata:
   author: Tiagoworks

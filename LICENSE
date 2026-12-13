@@ -207,7 +207,7 @@ THIRD-PARTY ATTRIBUTIONS, COPYRIGHTS AND MODIFICATIONS
 
 Copyright (c) 2026 Tiagoworks
 (Consolidacao, reescrita estrutural em portugues do Brasil, roteamento modular
-e conteudo autoral complementar da skill criar-site-e-app.)
+e conteudo autoral complementar da skill criar-sites-e-web-apps.)
 
 1. COMPONENTES SOB LICENCA APACHE 2.0
 
@@ -311,7 +311,7 @@ Em conformidade com a Apache License, Version 2.0 (Secoes 4a, 4b e 4c):
 - Esta distribuicao preserva integralmente o texto da Apache License 2.0 e todos
   os avisos de copyright e atribuicoes originais das obras de terceiros.
 - Todos os arquivos foram consolidados, traduzidos e adaptados para portugues do
-  Brasil como uma unica skill modular (criar-site-e-app) na suite Tiagoworks:
+  Brasil como uma unica skill modular (criar-sites-e-web-apps) na suite Tiagoworks:
   * SKILL.md: novo orquestrador enxuto com frontmatter contextual_resources.
   * references/direcao-estetica-e-design-system.md: unificacao e expansao de
     aesthetic-dials-and-taste.md e design-md-archetypes.md.

@@ -1,6 +1,6 @@
 # E-mails HTML responsivos
 
-Para disparo no servidor (Resend, Postmark, SES), filas, SPF/DKIM/DMARC e webhooks de bounce/supressão, delegue para `construir-backend`.
+Para disparo no servidor (Resend, Postmark, SES), filas, SPF/DKIM/DMARC e webhooks de bounce/supressão, delegue para `construir-backend-e-apis`.
 
 ## Regras estruturais para clientes de e-mail
 

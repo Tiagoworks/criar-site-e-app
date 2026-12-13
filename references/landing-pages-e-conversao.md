@@ -28,7 +28,7 @@ Evite empilhar blocos repetitivos de "3 ícones com texto genérico". Estruture 
 
 ## Fronteira de copy e oferta
 
-Para redação persuasiva, psicologia de conversão, precificação e tratamento de objeções, delegue para `escrever-e-vender`; para humanização editorial e microcopy natural em PT-BR sem foco comercial, delegue para `anti-escrita-de-ia-ptbr`. Mantenha aqui apenas a hierarquia de slots visuais (1 CTA primário por dobra, sem carrosséis lentos nem prova social fictícia).
+Para redação persuasiva, psicologia de conversão, precificação e tratamento de objeções, delegue para `copy-de-vendas-e-conversao`; para humanização editorial e microcopy natural em PT-BR sem foco comercial, delegue para `escrita-humana-sem-ia-ptbr`. Mantenha aqui apenas a hierarquia de slots visuais (1 CTA primário por dobra, sem carrosséis lentos nem prova social fictícia).
 
 ## Coreografia de scroll e performance
 
