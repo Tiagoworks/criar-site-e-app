@@ -1,6 +1,6 @@
 # Direção estética e design system
 
-<!-- Derivado de anthropics/skills/frontend-design (Apache-2.0); modificado por Tiagoworks. -->
+*Derivado de anthropics/skills/frontend-design (Apache-2.0); modificado por Tiagoworks.*
 
 ## Calibração pelos 3 eixos (dials)
 

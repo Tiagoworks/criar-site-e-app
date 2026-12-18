@@ -1,6 +1,6 @@
 # Auditoria e polimento de UI
 
-<!-- Derivado de pbakaus/impeccable (Apache-2.0); modificado por Tiagoworks. -->
+*Derivado de pbakaus/impeccable (Apache-2.0); modificado por Tiagoworks.*
 
 Escolha o modo operacional certo da skill conforme o gargalo da tela (estes são modos operacionais da skill, não comandos slash de interface). Em revisões completas, siga a ordem `Modo audit` -> `Modo distill` -> `Modo polish` e combine `Modo quieter`, `Modo harden`, `Modo clarify` ou `Modo bolder` conforme o sintoma encontrado.
 

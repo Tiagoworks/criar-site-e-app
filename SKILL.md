@@ -1,86 +1,54 @@
 ---
 name: criar-sites-e-web-apps
-description: "Acione automaticamente quando o usuário pedir para criar, melhorar, auditar ou otimizar sites, web apps, landing pages, design systems, componentes UI, animações web, bibliotecas de interface, performance Core Web Vitals ou e-mails HTML responsivos, mesmo em pedidos simples sem citar a skill. Não acione para construir backend, APIs, bancos, auth, pagamentos ou disparo de e-mails no servidor (construir-backend-e-apis), renderização de vídeos MP4 (criar-videos-por-codigo), textos/copy sem layout (copy-de-vendas-e-conversao), ideação aberta do zero (work-brainstorm) ou auditoria massiva multi-ciclo de projeto inteiro (cyclic-worker-team)."
-license: Apache-2.0
-metadata:
-  author: Tiagoworks
-  url: https://github.com/Tiagoworks
-  group: web-e-apps
-  version: 2.0.0
-  sources:
-    - "pbakaus/impeccable (Apache-2.0)"
-    - "anthropics/skills/frontend-design (Apache-2.0)"
-    - "Leonxlnx/taste-skill (MIT)"
-    - "VoltAgent/awesome-design-md (MIT)"
-    - "Motionsites-AI/claude-skill (MIT)"
-    - "OneWave-AI/claude-skills/claude-landing-composer (MIT)"
-    - "2389-research/landing-page-design (MIT)"
-    - "emilkowalski/skills/emil-design-eng (MIT)"
-    - "emilkowalski/skills/pick-ui-library (MIT)"
-    - "addyosmani/web-quality-skills/core-web-vitals (MIT)"
-    - "vercel-labs/agent-skills (MIT)"
-    - "Tiagoworks (e-mails HTML responsivos)"
-  contextual_resources:
-    - path: references/direcao-estetica-e-design-system.md
-      triggers: ["design system", "paleta", "tipografia web", "design tokens", "anti-slop", "acabamento visual", "design.md", "dark mode", "interface mobile", "responsivo", "web app", "site", "botão", "botões", "dashboard", "tailwind", "css", "frontend", "site institucional"]
-    - path: references/auditoria-e-polimento-ui.md
-      triggers: ["auditoria ui", "polish", "polir", "distill", "bolder", "quieter", "harden", "clarify", "contraste", "acessibilidade", "a11y", "overflow", "refinar ui", "interface web", "wcag", "ui design", "layout web", "auditar dashboard", "polir dashboard"]
-    - path: references/landing-pages-e-conversao.md
-      triggers: ["landing page", "página de vendas", "página web", "seção hero", "hero", "botão cta", "scroll", "parallax", "sticky", "carrossel web", "carrossel ui", "layout de conversão", "vibe discovery", "hero section", "responsividade mobile"]
-    - path: references/animacoes-e-microinteracoes.md
-      triggers: ["microinteração", "easing", "animação spring", "cubic-bezier", "stagger", "popover", "tooltip", "modal", "drawer", "transform-origin", "reduced-motion", "motion ui", "fps animação ui", "framer motion", "animação css", "animação web", "botão animado"]
-    - path: references/bibliotecas-ui-confiaveis.md
-      triggers: ["biblioteca ui", "componente ui", "headless ui", "radix", "base ui", "react aria", "toast", "select", "tabela virtualizada", "drag and drop", "date picker", "datepicker", "calendário", "dropdown", "cmdk", "modal dialog", "componente react", "shadcn", "radix ui"]
-    - path: references/performance-core-web-vitals.md
-      triggers: ["core web vitals", "lcp", "inp", "cls", "ttfb", "layout shift", "carregamento lento", "lighthouse", "bundle", "hidratação", "velocidade web", "performance web"]
-    - path: references/emails-html-responsivos.md
-      triggers: ["e-mail html", "email html", "email transacional", "email responsivo", "outlook", "gmail", "apple mail", "mso", "newsletter html", "template de e-mail html", "e-mail transacional"]
-    - path: templates/checklist-entrega-ui.md
-      triggers: ["checklist ui", "qa visual", "pré-entrega ui"]
-    - path: templates/estrutura-landing-page.md
-      triggers: ["estrutura landing", "blueprint landing", "wireframe landing"]
-    - path: templates/checklist-auditoria-motion.md
-      triggers: ["checklist motion", "auditoria motion", "jank"]
-    - path: templates/relatorio-core-web-vitals.md
-      triggers: ["relatório cwv", "relatório core web vitals", "diagnóstico cwv"]
-    - path: templates/email-transacional.html
-      triggers: ["template email html", "esqueleto email html", "e-mail transacional"]
+description: "Skill Agent Criar Sites e Web Apps: projeta, constrói e lapida sites, web apps, landing pages, design systems, animações, Core Web Vitals e e-mails HTML responsivos com direção visual autoral. Otimizada para economia de janela de contexto (carregamento progressivo). Não use para backend/APIs (construir-backend-e-apis), vídeos MP4 (criar-videos-por-codigo) nem copy sem layout."
 ---
-
 # Criação web e apps
 
 Crie, evolua, audite e otimize sites, web apps, landing pages, design systems, microinterações, bibliotecas de UI, performance web e e-mails HTML responsivos.
 
-## Orçamento de roteamento
+## Carregamento progressivo e autônomo
 
-- Carregue no máximo **2 referências** na fase de construção para manter foco e evitar conflito de regras.
-- Carregue templates de checklist apenas na **fase de validação** (ou quando o usuário pedir auditoria ou entrega estruturada).
-- Para templates de ponto de partida (`estrutura-landing-page.md` e `email-transacional.html`), carregue junto com a referência da frente correspondente.
+- **Início enxuto:** comece carregando **1 ou 2 referências** centrais da frente principal para manter foco no arranque.
+- **Expansão autônoma no meio do trabalho:** não existe teto fixo de 2 referências. Use o mapa de conteúdo abaixo para saber exatamente o que cada arquivo entrega e carregue novas referências sob demanda assim que o trabalho encostar em qualquer tema listado.
+- **Disciplina contra ruído:** não despeje todas as referências de uma vez sem motivo; puxe apenas os arquivos que realmente serão aplicados na etapa atual.
+- **Templates:** carregue `templates/estrutura-landing-page.md` junto com a referência de landing page; carregue checklists e relatórios na **fase de validação** (ou quando o usuário pedir auditoria ou entrega estruturada).
 
-## Roteamento sob demanda
+## Mapa de referências (quando abrir e o que tem dentro)
 
-| Frente ou necessidade | Referência principal | Template pareado |
-| :--- | :--- | :--- |
-| Identidade visual, tokens, breakpoints e `DESIGN.md` | `references/direcao-estetica-e-design-system.md` | `templates/checklist-entrega-ui.md` |
-| Auditar, enxugar, polir, blindar ou clarear uma UI | `references/auditoria-e-polimento-ui.md` | `templates/checklist-entrega-ui.md` |
-| Criar ou otimizar estrutura visual de landing page, hero e scroll | `references/landing-pages-e-conversao.md` | `templates/estrutura-landing-page.md` |
-| Projetar animações, curvas, molas, popovers e drawers | `references/animacoes-e-microinteracoes.md` | `templates/checklist-auditoria-motion.md` |
-| Escolher pacotes de UI e primitivas headless acessíveis | `references/bibliotecas-ui-confiaveis.md` | Sem template próprio (valide no `package.json`) |
-| Diagnosticar e acelerar LCP, INP, CLS, fontes e bundle | `references/performance-core-web-vitals.md` | `templates/relatorio-core-web-vitals.md` |
-| Codificar e-mail HTML (Outlook MSO, Gmail, dark mode) | `references/emails-html-responsivos.md` | `templates/email-transacional.html` |
+| Gatilho no trabalho | Referência | O que você encontra lá dentro | Template pareado |
+| :--- | :--- | :--- | :--- |
+| Identidade visual, paleta, tipografia, layout responsivo ou `DESIGN.md` | `references/direcao-estetica-e-design-system.md` | 3 dials numéricos (`DESIGN_VARIANCE`, `MOTION_INTENSITY`, `VISUAL_DENSITY`), breakpoints (`<640` a `>=1280px`), medida `60ch a 72ch`, `@container` + `subgrid`, 5 regras anti-slop e tabela completa de tokens `--surface-*`/`--text-*`/`--border-*` em claro e escuro (`oklch`/`rgba`). | `templates/checklist-entrega-ui.md` |
+| Revisão visual, excesso de ruído, acabamento, formulários ou segurança DOM | `references/auditoria-e-polimento-ui.md` | 7 modos operacionais (`audit`, `distill`, `polish`, `bolder`, `quieter`, `harden`, `clarify`), fórmula de raios concêntricos, WCAG AA, formulários acessíveis (`label`, `aria-invalid`, `aria-describedby`, `autocomplete`, `inputmode`, foco no 1º erro), higiene DOM/XSS e formato de relatório por severidade. | `templates/checklist-entrega-ui.md` |
+| Landing page, hero, vídeo de dobra, scroll ou SEO técnico | `references/landing-pages-e-conversao.md` | Vibe discovery em 4 perguntas, hero `100svh`/`100dvh`, vídeo com `poster` + `playsinline` + fallback `reduced-motion`, narrativa em 5 etapas, `overflow-x: clip` para proteger `position: sticky`, `scroll-timeline`/`IntersectionObserver` e SEO técnico (`canonical`, Open Graph, `JSON-LD`). | `templates/estrutura-landing-page.md` |
+| Transições, modais, drawers, popovers, molas ou microinterações | `references/animacoes-e-microinteracoes.md` | Curvas `cubic-bezier` exatas, tabela de durações (`100` a `260 ms`), física de mola (`stiffness: 420`, `damping: 32`, `mass: 0.8`), proibição de `scale(0)`, acordeão via `grid-template-rows`, `transform-origin`, hover protegido, área de toque mobile `44px`/`48px` via `::after` e CSS de `prefers-reduced-motion`. | `templates/checklist-auditoria-motion.md` |
+| Escolha de pacotes UI, modais/menus acessíveis, tabelas, datas ou toasts | `references/sub/bibliotecas-ui-confiaveis.md` | Regra `<dialog>`/`popover` nativos vs. lib, escolha única de base headless (Radix, Base UI ou React Aria), diferença `asChild` vs. `render` no `shadcn/ui`, critérios SSR/RSC/`"use client"` e matriz de 14 categorias (`sonner`, `cmdk`, `vaul`, `embla`, `@tanstack/react-virtual`, `react-day-picker`, etc.). | Validar no `package.json` |
+| Lentidão, LCP/INP/CLS, fontes, imagens, bundle React/Next ou embeds | `references/sub/performance-core-web-vitals.md` | Limiares CrUX vs. Lighthouse (TBT como proxy de INP), 4 sub-partes do LCP, 3 fases do INP, regras de imagem (`fetchpriority="high"` vs. `lazy`), ordem de impacto React/Next (`Promise.all`, `<Suspense>`, `React.lazy`, `"use client"`), padrão Facade para embeds e preservação de `bfcache`. | `templates/relatorio-core-web-vitals.md` |
+| Codificar e-mail HTML transacional ou responsivo | `references/sub/emails-html-responsivos.md` | Namespaces MSO 96 DPI, ghost tables `600px`, CSS inline, botão VML `<v:roundrect>`, matriz de compatibilidade (Outlook Desktop/Web, Gmail clipping `<80KB`, Apple Mail), defesa de dark mode (`[data-ogsc]`/`[data-ogsb]`) e template HTML completo pronto para uso. | Embutido na referência |
 
-## Exemplos de rotas compostas
+### O que tem nos templates de apoio
 
-1. **Nova landing page de produto SaaS:** fase de construção com `references/landing-pages-e-conversao.md` + `references/direcao-estetica-e-design-system.md` (e `templates/estrutura-landing-page.md`); fase de validação com `templates/checklist-entrega-ui.md`.
-2. **Revisão de dashboard lento e com UI poluída:** fase de construção com `references/auditoria-e-polimento-ui.md` + `references/performance-core-web-vitals.md`; fase de validação com `templates/relatorio-core-web-vitals.md` ou `templates/checklist-entrega-ui.md`.
-3. **Modal interativo com busca e transições em React:** fase de construção com `references/bibliotecas-ui-confiaveis.md` + `references/animacoes-e-microinteracoes.md`; fase de validação com `templates/checklist-auditoria-motion.md`.
+- `templates/estrutura-landing-page.md`: esqueleto modular de 6 blocos (briefing, nav, hero, mecanismo, diferenciais, FAQ e rodapé) para preencher antes de codar.
+- `templates/checklist-entrega-ui.md`: validação final de hierarquia, tokens, contraste WCAG AA, teclado, breakpoints e estados reais.
+- `templates/checklist-auditoria-motion.md`: auditoria de durações, GPU-only (`transform`/`opacity`), scroll, `<MotionConfig>` e `prefers-reduced-motion`.
+- `templates/relatorio-core-web-vitals.md`: modelo estruturado com tabela Campo (CrUX) vs. Lab (Lighthouse), decomposição LCP/INP e checklist pós-otimização.
+
+## Exemplos de rotas adaptativas
+
+1. **Nova landing page de produto SaaS:** comece com `references/landing-pages-e-conversao.md` + `references/direcao-estetica-e-design-system.md` (+ `templates/estrutura-landing-page.md`); ao criar microinterações de hero/drawer ou otimizar mídia/LCP, carregue também `references/animacoes-e-microinteracoes.md` e/ou `references/sub/performance-core-web-vitals.md`; valide com `templates/checklist-entrega-ui.md`.
+2. **Revisão de dashboard lento e com UI poluída:** comece com `references/auditoria-e-polimento-ui.md` + `references/sub/performance-core-web-vitals.md`; se precisar substituir tabela ou modal caseiro por primitiva acessível, puxe `references/sub/bibliotecas-ui-confiaveis.md`; valide com `templates/relatorio-core-web-vitals.md` ou `templates/checklist-entrega-ui.md`.
+3. **Web app interativo com busca, formulário e drawer em React:** comece com `references/sub/bibliotecas-ui-confiaveis.md` + `references/animacoes-e-microinteracoes.md`; se precisar definir tokens/escala visual ou blindar formulários/XSS, puxe `references/direcao-estetica-e-design-system.md` e `references/auditoria-e-polimento-ui.md`; valide com `templates/checklist-auditoria-motion.md`.
+
+## Execução em etapas obrigatórias
+
+Execute toda entrega em etapas dinâmicas e enxutas compatíveis com o escopo (ex.: direção visual e tokens -> estrutura e componentes -> estados/motion -> verificação visual e performance, ou recorte proporcional para ajustes menores). Cada etapa fecha com gate binário (`PASS`/`CORRIGIR`); se qualquer etapa reprovar (ex.: contraste, overflow mobile ou regressão de LCP/INP), rode loop cirúrgico apenas na etapa em `CORRIGIR` até zerar o problema antes de avançar.
 
 ## Fluxo de execução
 
-1. Identifique a frente principal da tarefa e respeite o orçamento de até 2 referências na construção.
+1. Identifique a frente principal da tarefa e carregue as 1 ou 2 referências iniciais mais relevantes pelo mapa acima.
 2. Antes de codificar, fixe direção estética (arquétipo, superfícies, tipografia e ação primária) e inspecione `package.json` se houver escolha de biblioteca.
-3. Implemente a solução completa com estados reais (carregamento, vazio, erro e foco).
-4. Na fase de validação, carregue o template de checklist ou relatório correspondente e corrija qualquer falha antes de entregar.
+3. Durante a implementação, consulte o mapa sempre que entrar em uma nova parte (formulário, modal/animação, componente headless, mídia/LCP, SEO ou polimento) e carregue a referência correspondente antes de escrever aquele trecho.
+4. Implemente a solução completa com estados reais (carregamento, vazio, erro e foco).
+5. Na fase de validação, carregue o template de checklist ou relatório correspondente e corrija qualquer falha antes de entregar.
 
 ## Regras transversais de qualidade
 
